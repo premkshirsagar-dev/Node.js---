@@ -18,3 +18,5 @@ const fs = require('fs');
 
 const b = fs.writeFileSync("text.txt"," this data is written using writeFilesync")
  console.log("This is work on no blocking console module..")
+
+ 
